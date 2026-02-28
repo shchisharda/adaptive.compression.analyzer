@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/shchisharda/Desktop/adaptive_compression_analyzer/adaptive.compression.analyzer/cpp-core/src/main'
+relocations:     []
+...
